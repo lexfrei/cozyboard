@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.29
-ARG BUN_VERSION=1.4-alpine
+ARG BUN_VERSION=1.5-alpine
 
 FROM oven/bun:${BUN_VERSION} AS deps
 WORKDIR /app
